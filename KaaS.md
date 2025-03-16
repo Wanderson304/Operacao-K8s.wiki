@@ -8,6 +8,7 @@ Soluções de nuvem prontas para uso que permitem que clusters de produção do 
 [Amazon Elastic Kubernetes Service](https://aws.amazon.com/eks/) (Amazon EKS) <br>
 [Google Kubernetes Engine](https://cloud.google.com/kubernetes-engine/) (GKE) <br>
 [DigitalOcean Kubernetes](https://www.digitalocean.com/products/kubernetes) <br>
+[Red Hat OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift) <br>
 
 [IBM Cloud Kubernetes Service](https://www.ibm.com/products/kubernetes-service) <br>
 [Oracle Container Engine for Kubernetes](https://www.oracle.com/cloud/cloud-native/container-engine-kubernetes/) <br>
