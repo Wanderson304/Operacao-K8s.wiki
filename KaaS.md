@@ -8,6 +8,7 @@ Associado a [Kubernetes/Formação](https://github.com/Wanderson304/Kubernetes/w
 Associado a [Azure AKS](https://github.com/Wanderson304/Azure-DevOps/wiki/AKS-(Servi%C3%A7o-de-Kubernetes-do-Azure)) <br>
 Associado a [AWS EKS](https://github.com/Wanderson304/AWS-DevOps/wiki/EKS]) <br>
 Associado a [Google GKS](https://github.com/Wanderson304/GCP-Geral/wiki/4-%E2%80%90-(GKE)-Google-Kubernetes-Engine) <br>
+Associado a [Rancher - Gerenciador de Cluster](https://github.com/Wanderson304/DevOps-Geral/wiki/Rancher) <br>
 
 [Lista de provedores de soluções certificados pela Kubernetes](https://kubernetes.io/docs/setup/production-environment/turnkey-solutions/) <br>
 
