@@ -2,6 +2,8 @@
 
 Soluções de nuvem prontas para uso que permitem que clusters de produção do Kubernetes sejam instalados, com apenas alguns comandos, em cima de infraestruturas de nuvem como serviço. Essas soluções abriram caminho para a orquestração de contêineres gerenciados como serviço, mais especificamente a solução Kubernetes gerenciado como serviço (KaaS)
 
+Associado a [Kubernetes/Formação](https://github.com/Wanderson304/Kubernetes/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
+
 [Lista de provedores de soluções certificados pela Kubernetes](https://kubernetes.io/docs/setup/production-environment/turnkey-solutions/) <br>
 
 **Exemplos de soluções KaaS são** 
